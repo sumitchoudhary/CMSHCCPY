@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_v28115h1",
+  "source_file": "CMS-HCC software V2824.115.T2/Program/V28115H1.sas",
+  "source_blob_sha": "affe3688c97d54717777d39ba6b19c3b28af9d24",
+  "source_commit": "c011921d1a2bb4feb46aa2326eabe53bc2991355",
+  "notes": "V28115H1 macro body copied verbatim (all hierarchy pairs, unmodified); caller declares a 6-HCC slice (heart-failure HCC221-224 + diabetes HCC35/36) and 2 fabricated beneficiary cases to exercise the CC->HCC array copy and two SET0 hierarchy branches."
+}

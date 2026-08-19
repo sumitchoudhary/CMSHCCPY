@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA mock_person
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote mock_person (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scored
+
+
+NOTE: Read 5 rows from mock_person.
+NOTE: Wrote scored (5 rows, 65 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=scored
+
+NOTE: PROC PRINT completed: 5 observations printed, 12 variables

@@ -1,0 +1,9 @@
+                        V28I0ED2 mandatory ICD10 age/sex edits (SEDITS=0, no MCE format lookup)
+
+                 case  sex  age    diag    cc
+female_D66_hemophilia  2     55  D66     112
+child_age10_J410       1     10  J410    -1.0
+age40_breast_cancer    2     40  C50011  22
+age5_perinatal_P040    1      5  P040    -1.0
+unrestricted_E119      1     60  E119    9999
+

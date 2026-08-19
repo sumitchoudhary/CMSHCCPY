@@ -1,0 +1,6 @@
+                              V28115H1 hierarchy zeroing (heart-failure + diabetes slice)
+
+                     case  CC221  CC222  CC223  CC224  CC35  CC36  HCC221  HCC222  HCC223  HCC224  HCC35  HCC36
+hf221_hf222_diab35_diab36      1      1      0      0     1     1       1       0       0       0      1      0
+hf224_only                     0      0      0      1     0     0       0       0       0       1      0      0
+

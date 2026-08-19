@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_scorevar",
+  "source_file": "CMS-HCC software V2824.115.T2/Program/SCOREVAR.sas",
+  "source_blob_sha": "5c6b85bd3dab0c4ba830d84626baea79ba1db8ce",
+  "source_commit": "c011921d1a2bb4feb46aa2326eabe53bc2991355",
+  "notes": "SCOREVAR macro body copied verbatim; caller uses published CNA coefficient values from the repo's own Program/C2824T2N.sas (public CMS reference table) against 3 fabricated dummy-variable combinations to exercise the dot-product accumulation."
+}
