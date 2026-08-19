@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_agesexv2",
+  "source_file": "CMS-HCC software V2824.115.T2/Program/AGESEXV2.sas",
+  "source_blob_sha": "6fe6d91e1b765aa60bcf1e2766efca20e0c519d8",
+  "source_commit": "c011921d1a2bb4feb46aa2326eabe53bc2991355",
+  "notes": "AGESEXV2 macro body copied verbatim; caller builds 5 synthetic beneficiary rows (fabricated IDs/ages, not from repo's Input/PERSON.csv) exercising aged, disabled, and originally-disabled branches, then prints the resulting age/sex cells and ORIGDS/DISABL flags."
+}

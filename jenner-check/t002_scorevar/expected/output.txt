@@ -1,0 +1,7 @@
+                                SCOREVAR dot-product against published CNA coefficients
+
+              case  F65_69  F70_74  HCC1  HCC2  SCORE_COMMUNITY_NA
+female_65_69_hcc1        1       0     1     0               0.631
+female_70_74_hcc2        0       1     0     1               0.895
+hcc1_and_hcc2_only       0       0     1     1               0.801
+

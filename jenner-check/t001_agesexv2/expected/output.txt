@@ -1,0 +1,9 @@
+                                  AGESEXV2 demographic cells (synthetic beneficiaries)
+
+person_id  sex  orec  agef  disabled dummy variable  originally disabled dummy variable  F65_69  F70_74  M65_69  M70_74  NEF65  NEM65
+BENE0001   2    0       42                        0                                   0       0       0       0       0      0      0
+BENE0002   1    1       68                        0                                   1       0       0       1       0      0      0
+BENE0003   2    0       71                        0                                   0       0       1       0       0      0      0
+BENE0004   1    3       30                        1                                   0       0       0       0       0      0      0
+BENE0005   2    1       66                        0                                   1       1       0       0       0      0      0
+

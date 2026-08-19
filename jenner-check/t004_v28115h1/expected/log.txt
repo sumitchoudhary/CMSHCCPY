@@ -1,0 +1,11 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA mock_hierarchy
+
+
+NOTE: Wrote mock_hierarchy (2 rows, 74 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mock_hierarchy
+
+NOTE: PROC PRINT completed: 2 observations printed, 13 variables

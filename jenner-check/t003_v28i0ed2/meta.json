@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_v28i0ed2",
+  "source_file": "CMS-HCC software V2824.115.T2/Program/V28I0ED2.sas",
+  "source_blob_sha": "48e51ef19572cf99609823800768a21df137ff95",
+  "source_commit": "c011921d1a2bb4feb46aa2326eabe53bc2991355",
+  "notes": "V28I0ED2 macro body copied verbatim; caller sets SEDITS=0 (skipping the optional MCE format-catalog lookups) and drives the 4 mandatory IN-list edit branches with 5 fabricated cases using ICD10 codes taken directly from the macro's own lists, plus one unrestricted code."
+}

@@ -1,0 +1,11 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA mock_diag_edits
+
+
+NOTE: Wrote mock_diag_edits (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mock_diag_edits
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables

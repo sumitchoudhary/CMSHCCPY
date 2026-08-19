@@ -1,0 +1,7 @@
+                    V2824T2M-style MERGE/FIRST.MBI/LAST.MBI control-break (synthetic beneficiaries)
+
+     mbi  agef  disabl  origds  has_diag  n_diag  f65_69  f70_74  m65_69  m70_74
+BENE1001    69       0       0         0       0       1       0       0       0
+BENE1002    76       0       1         1       1       0       0       0       0
+BENE1003    65       0       0         1       3       1       0       0       0
+

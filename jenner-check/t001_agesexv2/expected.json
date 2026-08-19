@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T11:52:00Z",
+  "_captured_run_id": "r_698142a437a043ce9f55a29db5f2f580",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mock_person (5 rows, 4 columns).",
+    "NOTE: Wrote scored (5 rows, 65 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 12 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
